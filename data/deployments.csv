@@ -1,0 +1,221 @@
+deployment_id,deployed_at,service,owner_team,version,day_of_week,status
+dep_0063,2026-03-13 03:49:27,payments-api,Payments,v2.5.63,Friday,success
+dep_0172,2026-03-13 06:19:13,data-pipelines,Data Platform,v2.8.172,Friday,success
+dep_0118,2026-03-13 09:46:19,billing-webhooks,Billing,v4.4.118,Friday,success
+dep_0020,2026-03-13 19:20:31,fulfillment-worker,Fulfillment,v1.3.20,Friday,success
+dep_0101,2026-03-13 21:30:18,payments-api,Payments,v1.7.101,Friday,success
+dep_0141,2026-03-14 08:34:07,identity-service,Identity,v4.11.141,Saturday,success
+dep_0070,2026-03-15 18:24:30,identity-service,Identity,v1.11.70,Sunday,success
+dep_0155,2026-03-16 01:30:54,data-pipelines,Data Platform,v4.13.155,Monday,success
+dep_0106,2026-03-16 02:14:43,data-pipelines,Data Platform,v1.8.106,Monday,success
+dep_0167,2026-03-16 02:47:33,payments-api,Payments,v2.12.167,Monday,success
+dep_0072,2026-03-16 12:21:42,billing-webhooks,Billing,v4.5.72,Monday,success
+dep_0001,2026-03-16 23:17:15,data-pipelines,Data Platform,v2.4.1,Monday,success
+dep_0046,2026-03-18 11:13:43,orders-api,Orders,v2.3.46,Wednesday,success
+dep_0184,2026-03-18 14:58:51,fulfillment-worker,Fulfillment,v2.10.184,Wednesday,success
+dep_0169,2026-03-19 21:05:17,identity-service,Identity,v4.13.169,Thursday,success
+dep_0217,2026-03-20 02:42:40,support-portal,Customer Support,v4.11.217,Friday,success
+dep_0185,2026-03-20 14:06:51,billing-webhooks,Billing,v3.2.185,Friday,success
+dep_0034,2026-03-20 16:05:54,billing-webhooks,Billing,v2.2.34,Friday,success
+dep_0160,2026-03-21 02:53:05,payments-api,Payments,v1.13.160,Saturday,failed
+dep_0038,2026-03-22 00:29:39,identity-service,Identity,v1.2.38,Sunday,success
+dep_0220,2026-03-22 18:08:33,billing-webhooks,Billing,v3.12.220,Sunday,success
+dep_0097,2026-03-22 18:40:43,billing-webhooks,Billing,v1.4.97,Sunday,success
+dep_0102,2026-03-22 21:14:59,payments-api,Payments,v3.18.102,Sunday,success
+dep_0088,2026-03-23 07:46:26,fulfillment-worker,Fulfillment,v4.17.88,Monday,success
+dep_0008,2026-03-23 07:55:06,identity-service,Identity,v4.8.8,Monday,success
+dep_0215,2026-03-23 10:42:18,billing-webhooks,Billing,v3.14.215,Monday,success
+dep_0214,2026-03-23 23:27:05,billing-webhooks,Billing,v4.5.214,Monday,success
+dep_0114,2026-03-24 07:53:58,data-pipelines,Data Platform,v1.14.114,Tuesday,success
+dep_0028,2026-03-25 01:25:46,payments-api,Payments,v3.3.28,Wednesday,success
+dep_0030,2026-03-25 01:41:34,orders-api,Orders,v1.2.30,Wednesday,success
+dep_0100,2026-03-25 06:40:13,payments-api,Payments,v3.2.100,Wednesday,success
+dep_0145,2026-03-25 07:56:34,payments-api,Payments,v2.12.145,Wednesday,success
+dep_0127,2026-03-25 14:10:44,data-pipelines,Data Platform,v3.0.127,Wednesday,failed
+dep_0005,2026-03-26 02:24:06,identity-service,Identity,v3.11.5,Thursday,success
+dep_0083,2026-03-26 13:23:40,identity-service,Identity,v4.4.83,Thursday,success
+dep_0154,2026-03-26 14:32:14,billing-webhooks,Billing,v1.16.154,Thursday,success
+dep_0081,2026-03-26 22:49:19,data-pipelines,Data Platform,v1.18.81,Thursday,success
+dep_0079,2026-03-27 05:19:06,fulfillment-worker,Fulfillment,v1.9.79,Friday,success
+dep_0193,2026-03-27 20:02:42,payments-api,Payments,v3.4.193,Friday,success
+dep_0206,2026-03-27 20:34:32,payments-api,Payments,v1.12.206,Friday,success
+dep_0158,2026-03-27 20:41:56,billing-webhooks,Billing,v2.13.158,Friday,success
+dep_0039,2026-03-29 11:56:04,billing-webhooks,Billing,v2.11.39,Sunday,success
+dep_0161,2026-03-29 17:03:37,identity-service,Identity,v3.3.161,Sunday,success
+dep_0117,2026-03-30 02:17:49,data-pipelines,Data Platform,v4.10.117,Monday,success
+dep_0041,2026-03-30 08:07:56,data-pipelines,Data Platform,v1.17.41,Monday,success
+dep_0074,2026-03-30 14:11:03,payments-api,Payments,v3.12.74,Monday,success
+dep_0136,2026-03-30 20:06:57,data-pipelines,Data Platform,v1.9.136,Monday,success
+dep_0013,2026-03-31 08:08:15,data-pipelines,Data Platform,v3.18.13,Tuesday,success
+dep_0123,2026-03-31 13:55:41,billing-webhooks,Billing,v2.2.123,Tuesday,success
+dep_0115,2026-04-01 15:59:45,data-pipelines,Data Platform,v3.16.115,Wednesday,success
+dep_0015,2026-04-01 20:10:50,orders-api,Orders,v4.2.15,Wednesday,success
+dep_0163,2026-04-01 21:30:14,billing-webhooks,Billing,v1.11.163,Wednesday,success
+dep_0218,2026-04-02 00:09:54,identity-service,Identity,v4.1.218,Thursday,success
+dep_0197,2026-04-02 06:51:38,billing-webhooks,Billing,v2.8.197,Thursday,failed
+dep_0109,2026-04-02 10:26:44,data-pipelines,Data Platform,v4.9.109,Thursday,success
+dep_0009,2026-04-02 11:22:13,identity-service,Identity,v3.2.9,Thursday,success
+dep_0010,2026-04-02 14:24:17,payments-api,Payments,v2.10.10,Thursday,success
+dep_0004,2026-04-02 22:27:21,payments-api,Payments,v3.4.4,Thursday,success
+dep_0031,2026-04-03 13:31:30,orders-api,Orders,v2.12.31,Friday,success
+dep_0153,2026-04-03 13:47:04,payments-api,Payments,v4.14.153,Friday,success
+dep_0137,2026-04-03 17:47:26,payments-api,Payments,v2.6.137,Friday,failed
+dep_0095,2026-04-03 19:06:55,payments-api,Payments,v1.18.95,Friday,success
+dep_0180,2026-04-03 19:29:48,payments-api,Payments,v4.18.180,Friday,success
+dep_0060,2026-04-03 21:05:18,orders-api,Orders,v3.2.60,Friday,success
+dep_0107,2026-04-04 15:33:41,identity-service,Identity,v4.8.107,Saturday,success
+dep_0058,2026-04-04 19:36:19,fulfillment-worker,Fulfillment,v4.17.58,Saturday,success
+dep_0209,2026-04-04 21:29:44,billing-webhooks,Billing,v4.5.209,Saturday,success
+dep_0129,2026-04-05 05:11:05,data-pipelines,Data Platform,v4.7.129,Sunday,success
+dep_0192,2026-04-05 06:21:49,billing-webhooks,Billing,v4.6.192,Sunday,success
+dep_0179,2026-04-06 11:22:46,billing-webhooks,Billing,v2.7.179,Monday,success
+dep_0077,2026-04-07 00:39:09,fulfillment-worker,Fulfillment,v2.4.77,Tuesday,success
+dep_0019,2026-04-07 04:23:48,billing-webhooks,Billing,v2.17.19,Tuesday,success
+dep_0150,2026-04-08 02:53:48,identity-service,Identity,v2.18.150,Wednesday,success
+dep_0050,2026-04-10 06:52:58,orders-api,Orders,v4.11.50,Friday,success
+dep_0178,2026-04-10 10:49:10,identity-service,Identity,v1.16.178,Friday,success
+dep_0140,2026-04-10 21:46:43,payments-api,Payments,v4.17.140,Friday,success
+dep_0011,2026-04-11 01:51:20,identity-service,Identity,v4.8.11,Saturday,success
+dep_0051,2026-04-11 07:01:42,identity-service,Identity,v2.12.51,Saturday,success
+dep_0130,2026-04-11 14:40:16,data-pipelines,Data Platform,v4.8.130,Saturday,success
+dep_0135,2026-04-11 19:51:22,orders-api,Orders,v2.6.135,Saturday,success
+dep_0037,2026-04-12 08:25:08,data-pipelines,Data Platform,v3.14.37,Sunday,success
+dep_0035,2026-04-12 12:07:56,data-pipelines,Data Platform,v2.18.35,Sunday,success
+dep_0120,2026-04-12 18:24:14,orders-api,Orders,v4.1.120,Sunday,success
+dep_0205,2026-04-12 22:09:18,payments-api,Payments,v4.0.205,Sunday,success
+dep_0049,2026-04-13 08:10:50,orders-api,Orders,v1.12.49,Monday,success
+dep_0177,2026-04-13 13:37:25,orders-api,Orders,v1.12.177,Monday,success
+dep_0053,2026-04-15 05:37:16,payments-api,Payments,v1.3.53,Wednesday,success
+dep_0087,2026-04-15 10:17:56,billing-webhooks,Billing,v3.17.87,Wednesday,failed
+dep_0018,2026-04-15 16:48:11,payments-api,Payments,v1.9.18,Wednesday,success
+dep_0170,2026-04-16 06:48:32,billing-webhooks,Billing,v1.11.170,Thursday,success
+dep_0085,2026-04-16 10:54:15,identity-service,Identity,v1.8.85,Thursday,success
+dep_0084,2026-04-16 19:51:58,identity-service,Identity,v4.14.84,Thursday,success
+dep_0017,2026-04-16 20:21:07,billing-webhooks,Billing,v3.13.17,Thursday,success
+dep_0043,2026-04-17 01:00:21,billing-webhooks,Billing,v2.8.43,Friday,failed
+dep_0052,2026-04-17 11:41:32,orders-api,Orders,v4.17.52,Friday,success
+dep_0152,2026-04-17 12:08:00,payments-api,Payments,v3.7.152,Friday,success
+dep_0182,2026-04-17 18:03:22,data-pipelines,Data Platform,v1.9.182,Friday,success
+dep_0164,2026-04-17 18:14:51,billing-webhooks,Billing,v4.17.164,Friday,success
+dep_0105,2026-04-17 19:05:38,payments-api,Payments,v1.13.105,Friday,success
+dep_0204,2026-04-17 21:29:04,payments-api,Payments,v1.15.204,Friday,success
+dep_0126,2026-04-18 07:47:05,payments-api,Payments,v4.3.126,Saturday,success
+dep_0128,2026-04-19 11:23:27,identity-service,Identity,v2.7.128,Sunday,success
+dep_0094,2026-04-20 00:45:34,billing-webhooks,Billing,v2.8.94,Monday,failed
+dep_0098,2026-04-20 02:15:07,data-pipelines,Data Platform,v4.7.98,Monday,success
+dep_0144,2026-04-20 20:26:07,billing-webhooks,Billing,v2.1.144,Monday,success
+dep_0021,2026-04-21 07:03:15,orders-api,Orders,v1.2.21,Tuesday,success
+dep_0061,2026-04-21 07:51:12,identity-service,Identity,v2.0.61,Tuesday,failed
+dep_0190,2026-04-21 17:24:41,fulfillment-worker,Fulfillment,v3.4.190,Tuesday,success
+dep_0090,2026-04-21 21:37:23,data-pipelines,Data Platform,v4.17.90,Tuesday,success
+dep_0092,2026-04-22 03:47:34,payments-api,Payments,v2.6.92,Wednesday,success
+dep_0054,2026-04-22 13:38:32,billing-webhooks,Billing,v1.12.54,Wednesday,success
+dep_0175,2026-04-22 18:27:36,fulfillment-worker,Fulfillment,v4.13.175,Wednesday,success
+dep_0176,2026-04-23 05:51:39,billing-webhooks,Billing,v4.11.176,Thursday,success
+dep_0057,2026-04-23 12:44:18,data-pipelines,Data Platform,v2.6.57,Thursday,success
+dep_0181,2026-04-23 20:20:09,support-portal,Customer Support,v4.2.181,Thursday,success
+dep_0122,2026-04-24 03:55:54,payments-api,Payments,v4.3.122,Friday,success
+dep_0201,2026-04-24 04:08:02,payments-api,Payments,v3.15.201,Friday,success
+dep_0151,2026-04-24 04:50:57,orders-api,Orders,v1.8.151,Friday,success
+dep_0212,2026-04-24 08:07:51,identity-service,Identity,v3.13.212,Friday,success
+dep_0183,2026-04-24 13:39:38,payments-api,Payments,v4.14.183,Friday,success
+dep_0068,2026-04-24 14:14:24,payments-api,Payments,v2.6.68,Friday,failed
+dep_0119,2026-04-24 17:48:34,billing-webhooks,Billing,v4.14.119,Friday,success
+dep_0056,2026-04-24 19:20:42,fulfillment-worker,Fulfillment,v1.9.56,Friday,success
+dep_0104,2026-04-24 21:58:18,payments-api,Payments,v4.3.104,Friday,success
+dep_0096,2026-04-25 05:03:16,billing-webhooks,Billing,v4.3.96,Saturday,success
+dep_0166,2026-04-25 11:00:11,payments-api,Payments,v2.18.166,Saturday,success
+dep_0075,2026-04-25 12:17:48,billing-webhooks,Billing,v4.8.75,Saturday,success
+dep_0124,2026-04-25 19:44:25,fulfillment-worker,Fulfillment,v1.10.124,Saturday,success
+dep_0189,2026-04-26 09:41:44,data-pipelines,Data Platform,v4.4.189,Sunday,success
+dep_0174,2026-04-27 02:25:55,data-pipelines,Data Platform,v1.13.174,Monday,failed
+dep_0148,2026-04-28 03:43:23,fulfillment-worker,Fulfillment,v3.1.148,Tuesday,success
+dep_0014,2026-04-28 07:08:32,data-pipelines,Data Platform,v4.2.14,Tuesday,success
+dep_0219,2026-04-28 12:36:02,payments-api,Payments,v2.14.219,Tuesday,success
+dep_0138,2026-04-28 16:32:58,billing-webhooks,Billing,v3.5.138,Tuesday,success
+dep_0168,2026-04-29 09:46:20,billing-webhooks,Billing,v1.1.168,Wednesday,success
+dep_0024,2026-04-29 14:57:33,data-pipelines,Data Platform,v4.3.24,Wednesday,success
+dep_0198,2026-04-29 17:59:06,billing-webhooks,Billing,v1.9.198,Wednesday,success
+dep_0125,2026-04-30 10:40:45,orders-api,Orders,v4.17.125,Thursday,failed
+dep_0121,2026-04-30 12:42:50,billing-webhooks,Billing,v2.15.121,Thursday,success
+dep_0080,2026-04-30 12:45:12,orders-api,Orders,v1.18.80,Thursday,success
+dep_0188,2026-05-01 09:16:46,data-pipelines,Data Platform,v2.10.188,Friday,failed
+dep_0213,2026-05-01 10:11:31,identity-service,Identity,v4.11.213,Friday,success
+dep_0042,2026-05-01 16:32:31,payments-api,Payments,v3.1.42,Friday,failed
+dep_0207,2026-05-01 17:50:04,payments-api,Payments,v3.7.207,Friday,success
+dep_0032,2026-05-01 19:18:27,payments-api,Payments,v4.4.32,Friday,failed
+dep_0134,2026-05-02 08:00:36,identity-service,Identity,v1.15.134,Saturday,success
+dep_0200,2026-05-02 16:23:15,billing-webhooks,Billing,v4.2.200,Saturday,success
+dep_0111,2026-05-03 16:52:00,support-portal,Customer Support,v4.13.111,Sunday,failed
+dep_0048,2026-05-04 00:11:47,identity-service,Identity,v3.13.48,Monday,success
+dep_0047,2026-05-04 19:47:09,data-pipelines,Data Platform,v2.5.47,Monday,success
+dep_0071,2026-05-05 17:47:47,billing-webhooks,Billing,v2.15.71,Tuesday,success
+dep_0036,2026-05-05 21:37:36,data-pipelines,Data Platform,v3.8.36,Tuesday,success
+dep_0103,2026-05-06 03:34:14,fulfillment-worker,Fulfillment,v2.8.103,Wednesday,success
+dep_0044,2026-05-06 17:00:07,billing-webhooks,Billing,v1.4.44,Wednesday,success
+dep_0082,2026-05-06 21:23:04,billing-webhooks,Billing,v3.0.82,Wednesday,success
+dep_0162,2026-05-06 23:03:18,orders-api,Orders,v3.11.162,Wednesday,success
+dep_0173,2026-05-07 05:08:24,payments-api,Payments,v2.16.173,Thursday,success
+dep_0156,2026-05-08 02:57:05,billing-webhooks,Billing,v3.4.156,Friday,failed
+dep_0099,2026-05-08 09:55:37,billing-webhooks,Billing,v4.9.99,Friday,success
+dep_0216,2026-05-08 11:28:02,billing-webhooks,Billing,v3.13.216,Friday,success
+dep_0211,2026-05-08 12:48:41,payments-api,Payments,v2.9.211,Friday,success
+dep_0029,2026-05-08 15:55:59,payments-api,Payments,v1.14.29,Friday,success
+dep_0027,2026-05-08 18:22:27,payments-api,Payments,v4.14.27,Friday,success
+dep_0055,2026-05-08 20:43:46,payments-api,Payments,v2.11.55,Friday,success
+dep_0186,2026-05-08 21:10:23,payments-api,Payments,v3.9.186,Friday,success
+dep_0066,2026-05-09 05:47:55,orders-api,Orders,v4.14.66,Saturday,success
+dep_0195,2026-05-09 07:34:15,identity-service,Identity,v3.15.195,Saturday,success
+dep_0202,2026-05-09 19:00:57,payments-api,Payments,v1.0.202,Saturday,success
+dep_0210,2026-05-10 01:18:12,payments-api,Payments,v1.6.210,Sunday,success
+dep_0006,2026-05-10 17:07:59,identity-service,Identity,v4.2.6,Sunday,success
+dep_0064,2026-05-11 01:35:15,data-pipelines,Data Platform,v1.14.64,Monday,success
+dep_0131,2026-05-11 09:43:34,orders-api,Orders,v2.2.131,Monday,success
+dep_0016,2026-05-11 16:16:35,data-pipelines,Data Platform,v1.3.16,Monday,success
+dep_0078,2026-05-11 22:16:49,payments-api,Payments,v3.5.78,Monday,success
+dep_0139,2026-05-13 09:47:55,identity-service,Identity,v3.3.139,Wednesday,success
+dep_0116,2026-05-13 15:15:29,billing-webhooks,Billing,v2.12.116,Wednesday,success
+dep_0089,2026-05-14 14:50:01,data-pipelines,Data Platform,v1.9.89,Thursday,success
+dep_0171,2026-05-14 16:42:19,payments-api,Payments,v1.7.171,Thursday,success
+dep_0159,2026-05-15 13:20:27,payments-api,Payments,v3.8.159,Friday,success
+dep_0149,2026-05-15 21:01:03,payments-api,Payments,v3.7.149,Friday,success
+dep_0133,2026-05-15 21:22:36,payments-api,Payments,v3.9.133,Friday,failed
+dep_0113,2026-05-15 21:51:15,payments-api,Payments,v2.9.113,Friday,success
+dep_0067,2026-05-18 15:40:15,payments-api,Payments,v3.14.67,Monday,failed
+dep_0191,2026-05-19 02:41:42,identity-service,Identity,v4.16.191,Tuesday,success
+dep_0065,2026-05-19 17:38:20,billing-webhooks,Billing,v4.16.65,Tuesday,success
+dep_0022,2026-05-20 04:08:42,identity-service,Identity,v4.17.22,Wednesday,success
+dep_0076,2026-05-21 01:22:14,billing-webhooks,Billing,v1.1.76,Thursday,success
+dep_0002,2026-05-21 02:37:27,data-pipelines,Data Platform,v1.0.2,Thursday,success
+dep_0146,2026-05-21 13:37:47,data-pipelines,Data Platform,v2.13.146,Thursday,success
+dep_0069,2026-05-21 14:26:03,billing-webhooks,Billing,v2.13.69,Thursday,success
+dep_0040,2026-05-21 22:19:39,billing-webhooks,Billing,v1.17.40,Thursday,success
+dep_0110,2026-05-22 01:29:05,billing-webhooks,Billing,v3.8.110,Friday,success
+dep_0091,2026-05-22 10:22:44,billing-webhooks,Billing,v4.8.91,Friday,success
+dep_0033,2026-05-22 12:03:37,payments-api,Payments,v4.16.33,Friday,success
+dep_0025,2026-05-22 12:04:45,payments-api,Payments,v1.7.25,Friday,failed
+dep_0199,2026-05-22 13:58:14,payments-api,Payments,v4.11.199,Friday,success
+dep_0026,2026-05-22 19:13:34,payments-api,Payments,v2.18.26,Friday,success
+dep_0157,2026-05-22 22:20:24,payments-api,Payments,v3.14.157,Friday,success
+dep_0203,2026-05-22 23:38:33,identity-service,Identity,v4.3.203,Friday,success
+dep_0003,2026-05-23 06:45:41,payments-api,Payments,v4.7.3,Saturday,success
+dep_0012,2026-05-24 22:20:13,orders-api,Orders,v4.12.12,Sunday,success
+dep_0196,2026-05-25 14:29:49,payments-api,Payments,v3.12.196,Monday,success
+dep_0142,2026-05-26 12:52:40,data-pipelines,Data Platform,v3.3.142,Tuesday,success
+dep_0045,2026-05-26 17:09:27,identity-service,Identity,v2.1.45,Tuesday,success
+dep_0208,2026-05-26 23:48:21,data-pipelines,Data Platform,v2.1.208,Tuesday,success
+dep_0132,2026-05-27 09:40:27,billing-webhooks,Billing,v3.14.132,Wednesday,success
+dep_0093,2026-05-27 16:38:18,billing-webhooks,Billing,v1.6.93,Wednesday,success
+dep_0187,2026-05-28 01:50:40,identity-service,Identity,v3.2.187,Thursday,success
+dep_0023,2026-05-29 13:13:59,billing-webhooks,Billing,v2.9.23,Friday,success
+dep_0059,2026-05-29 19:28:28,payments-api,Payments,v2.16.59,Friday,success
+dep_0062,2026-05-30 02:29:26,support-portal,Customer Support,v2.12.62,Saturday,success
+dep_0147,2026-05-30 13:17:02,identity-service,Identity,v3.6.147,Saturday,success
+dep_0165,2026-05-30 21:41:35,identity-service,Identity,v1.8.165,Saturday,failed
+dep_0007,2026-05-31 11:36:12,identity-service,Identity,v1.1.7,Sunday,success
+dep_0112,2026-05-31 15:40:28,billing-webhooks,Billing,v1.6.112,Sunday,success
+dep_0073,2026-05-31 17:01:58,orders-api,Orders,v4.18.73,Sunday,success
+dep_0143,2026-05-31 17:20:58,billing-webhooks,Billing,v2.2.143,Sunday,success
+dep_0108,2026-06-02 15:05:30,data-pipelines,Data Platform,v3.13.108,Tuesday,success
+dep_0194,2026-06-05 12:26:23,payments-api,Payments,v2.14.194,Friday,success
+dep_0086,2026-06-05 12:31:54,payments-api,Payments,v3.5.86,Friday,success

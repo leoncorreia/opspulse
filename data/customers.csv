@@ -1,0 +1,11 @@
+customer_name,customer_tier,region,arr,industry,health_score,account_owner
+Northstar Bank,enterprise,NA,1250000.0,Financial Services,62,Maya Reynolds
+Apex Retail Group,enterprise,NA,980000.0,Retail,68,Drew Campbell
+Helio Health,enterprise,NA,860000.0,Healthcare,71,Sofia Nguyen
+Summit Airlines,enterprise,EMEA,740000.0,Travel,66,Amir Haddad
+BluePeak Logistics,enterprise,APAC,690000.0,Logistics,73,Lena Brooks
+Cobalt Manufacturing,business,NA,280000.0,Manufacturing,79,Noah Stone
+Orbit Media,business,EMEA,190000.0,Media,76,Ivy Cohen
+Riverline SaaS,business,NA,145000.0,Software,82,Mateo Price
+BrightCart,startup,APAC,65000.0,Ecommerce,88,Nina Fox
+Foundry Labs,startup,NA,42000.0,Technology,91,Eli Hart

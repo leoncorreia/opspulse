@@ -1,0 +1,101 @@
+approval_id,requested_at,approved_at,request_type,requester_team,approver_team,status,linked_ticket_id,customer_name,arr_blocked
+apr_0057,2026-03-13 09:49:34,2026-03-13 21:28:02,platform,Billing,Platform Operations,approved,tkt_00688,Apex Retail Group,980000.0
+apr_0040,2026-03-13 16:54:34,2026-03-16 01:16:30,security,Fulfillment,Security,approved,tkt_00890,Foundry Labs,42000.0
+apr_0078,2026-03-14 05:22:55,2026-03-14 22:42:23,platform,Billing,Platform Operations,approved,tkt_01041,Northstar Bank,1250000.0
+apr_0065,2026-03-14 19:44:41,2026-03-17 20:52:31,security,Data Platform,Security,approved,tkt_00774,BrightCart,65000.0
+apr_0086,2026-03-15 09:15:23,2026-03-16 03:37:14,legal,Billing,Legal,approved,\N,Apex Retail Group,980000.0
+apr_0024,2026-03-16 21:33:53,2026-03-17 21:20:49,finance,Fulfillment,Finance,approved,tkt_00044,Foundry Labs,42000.0
+apr_0074,2026-03-17 13:54:44,2026-03-18 22:39:39,finance,Data Platform,Finance,approved,\N,Apex Retail Group,980000.0
+apr_0081,2026-03-17 18:49:14,2026-03-18 20:40:13,platform,Orders,Platform Operations,approved,tkt_00221,Northstar Bank,1250000.0
+apr_0041,2026-03-18 17:00:42,2026-03-22 11:15:56,security,Billing,Security,approved,tkt_01099,Apex Retail Group,980000.0
+apr_0038,2026-03-19 09:49:36,\N,finance,Fulfillment,Finance,pending,\N,Cobalt Manufacturing,280000.0
+apr_0093,2026-03-20 02:25:48,2026-03-22 22:55:07,security,Customer Support,Security,approved,\N,BluePeak Logistics,690000.0
+apr_0084,2026-03-21 11:42:19,2026-03-22 04:07:14,manager,Identity,Engineering Management,approved,tkt_00897,Helio Health,860000.0
+apr_0021,2026-03-21 22:13:21,2026-03-23 03:56:15,finance,Data Platform,Finance,approved,tkt_01054,Apex Retail Group,980000.0
+apr_0032,2026-03-22 01:27:34,2026-03-23 12:46:56,finance,Customer Support,Finance,approved,\N,Apex Retail Group,980000.0
+apr_0100,2026-03-22 14:46:34,\N,security,Billing,Security,pending,tkt_00872,Helio Health,860000.0
+apr_0067,2026-03-23 18:14:15,2026-03-27 06:02:09,security,Data Platform,Security,approved,tkt_00591,Riverline SaaS,145000.0
+apr_0056,2026-03-24 16:34:15,2026-03-27 21:47:08,security,Orders,Security,approved,tkt_00256,Northstar Bank,1250000.0
+apr_0068,2026-03-24 18:14:24,2026-03-26 13:09:21,finance,Payments,Finance,approved,tkt_00169,Apex Retail Group,980000.0
+apr_0082,2026-03-25 09:14:29,2026-03-25 11:14:29,finance,Identity,Finance,approved,tkt_00814,Northstar Bank,1250000.0
+apr_0006,2026-03-27 13:57:19,2026-03-31 04:08:14,security,Data Platform,Security,approved,\N,Apex Retail Group,980000.0
+apr_0088,2026-03-28 17:59:08,2026-03-29 19:37:32,platform,Fulfillment,Platform Operations,approved,\N,BluePeak Logistics,690000.0
+apr_0047,2026-03-29 08:48:17,2026-04-02 05:25:54,security,Fulfillment,Security,approved,\N,Northstar Bank,1250000.0
+apr_0013,2026-03-30 17:49:04,\N,manager,Billing,Engineering Management,pending,\N,Northstar Bank,1250000.0
+apr_0016,2026-03-31 01:22:04,2026-04-01 04:17:33,finance,Fulfillment,Finance,approved,\N,Helio Health,860000.0
+apr_0071,2026-03-31 07:43:07,2026-04-01 12:58:08,finance,Payments,Finance,approved,\N,Helio Health,860000.0
+apr_0052,2026-03-31 22:01:56,2026-04-01 22:53:09,finance,Fulfillment,Finance,approved,tkt_01004,Summit Airlines,740000.0
+apr_0036,2026-04-02 11:39:46,2026-04-04 12:25:43,security,Orders,Security,approved,\N,Apex Retail Group,980000.0
+apr_0037,2026-04-02 15:11:34,\N,security,Data Platform,Security,pending,tkt_01063,Helio Health,860000.0
+apr_0039,2026-04-03 17:41:19,2026-04-04 19:12:51,finance,Orders,Finance,approved,tkt_01080,Apex Retail Group,980000.0
+apr_0085,2026-04-03 18:53:07,2026-04-04 02:51:20,manager,Fulfillment,Engineering Management,approved,tkt_00997,Apex Retail Group,980000.0
+apr_0028,2026-04-04 05:41:09,2026-04-07 07:05:10,security,Identity,Security,approved,tkt_00681,Riverline SaaS,145000.0
+apr_0019,2026-04-04 10:16:49,2026-04-07 10:43:13,security,Billing,Security,approved,\N,Helio Health,860000.0
+apr_0027,2026-04-05 15:13:55,2026-04-09 06:03:45,security,Billing,Security,approved,\N,Summit Airlines,740000.0
+apr_0064,2026-04-05 20:00:05,2026-04-06 23:03:50,platform,Billing,Platform Operations,approved,\N,Summit Airlines,740000.0
+apr_0031,2026-04-05 23:26:36,2026-04-09 13:17:23,security,Data Platform,Security,approved,tkt_00352,Northstar Bank,1250000.0
+apr_0076,2026-04-06 05:19:44,2026-04-08 12:12:09,legal,Fulfillment,Legal,approved,tkt_00095,Northstar Bank,1250000.0
+apr_0043,2026-04-06 07:13:11,2026-04-07 16:48:46,finance,Data Platform,Finance,approved,tkt_00349,Helio Health,860000.0
+apr_0033,2026-04-06 14:56:49,2026-04-07 21:47:57,finance,Billing,Finance,approved,tkt_00827,Helio Health,860000.0
+apr_0073,2026-04-07 14:11:29,2026-04-11 06:27:34,security,Identity,Security,approved,\N,Summit Airlines,740000.0
+apr_0079,2026-04-07 16:27:46,2026-04-09 15:10:19,finance,Data Platform,Finance,approved,tkt_00486,Northstar Bank,1250000.0
+apr_0070,2026-04-09 22:33:45,2026-04-11 06:26:05,finance,Identity,Finance,approved,tkt_00487,Apex Retail Group,980000.0
+apr_0001,2026-04-11 01:28:56,2026-04-12 01:07:24,finance,Fulfillment,Finance,approved,\N,Northstar Bank,1250000.0
+apr_0097,2026-04-12 02:43:49,2026-04-13 00:56:13,manager,Identity,Engineering Management,approved,tkt_00675,BrightCart,65000.0
+apr_0058,2026-04-12 05:37:37,2026-04-16 04:24:54,security,Billing,Security,approved,\N,Riverline SaaS,145000.0
+apr_0005,2026-04-13 18:54:58,\N,platform,Payments,Platform Operations,pending,\N,BrightCart,65000.0
+apr_0025,2026-04-14 00:20:12,2026-04-15 01:34:37,finance,Identity,Finance,approved,\N,Northstar Bank,1250000.0
+apr_0099,2026-04-16 07:35:58,2026-04-17 13:07:43,manager,Payments,Engineering Management,approved,\N,Apex Retail Group,980000.0
+apr_0053,2026-04-16 10:55:08,2026-04-18 01:02:12,legal,Customer Support,Legal,approved,tkt_00834,Northstar Bank,1250000.0
+apr_0077,2026-04-16 11:27:49,2026-04-20 21:52:20,security,Identity,Security,approved,tkt_01174,Summit Airlines,740000.0
+apr_0046,2026-04-19 07:25:58,2026-04-20 03:05:35,manager,Customer Support,Engineering Management,approved,tkt_00678,Northstar Bank,1250000.0
+apr_0054,2026-04-22 03:17:13,2026-04-23 07:50:19,finance,Fulfillment,Finance,approved,tkt_00689,Summit Airlines,740000.0
+apr_0009,2026-04-22 07:02:09,2026-04-22 15:57:54,platform,Fulfillment,Platform Operations,approved,\N,Cobalt Manufacturing,280000.0
+apr_0091,2026-04-22 20:20:54,2026-04-27 00:36:42,security,Payments,Security,approved,\N,Helio Health,860000.0
+apr_0011,2026-04-23 00:52:07,\N,security,Fulfillment,Security,pending,tkt_00961,Summit Airlines,740000.0
+apr_0075,2026-04-23 10:06:32,2026-04-27 04:23:31,security,Identity,Security,approved,tkt_00974,BluePeak Logistics,690000.0
+apr_0044,2026-04-24 11:54:03,2026-04-27 04:54:30,legal,Payments,Legal,approved,tkt_00126,Cobalt Manufacturing,280000.0
+apr_0066,2026-04-25 01:37:23,2026-04-28 01:30:37,security,Billing,Security,approved,tkt_00249,Riverline SaaS,145000.0
+apr_0080,2026-04-25 20:56:20,2026-04-25 22:56:20,finance,Orders,Finance,approved,tkt_00320,BluePeak Logistics,690000.0
+apr_0083,2026-04-26 13:16:57,2026-04-27 18:17:20,finance,Customer Support,Finance,approved,tkt_00273,Apex Retail Group,980000.0
+apr_0062,2026-04-29 02:50:37,2026-05-01 20:58:51,security,Payments,Security,approved,\N,Northstar Bank,1250000.0
+apr_0042,2026-04-29 09:56:52,2026-04-30 08:12:53,platform,Customer Support,Platform Operations,approved,\N,Apex Retail Group,980000.0
+apr_0004,2026-04-30 17:22:54,2026-05-01 22:48:22,legal,Identity,Legal,approved,tkt_00797,Summit Airlines,740000.0
+apr_0015,2026-05-01 00:09:18,2026-05-04 17:16:10,security,Data Platform,Security,approved,tkt_00898,Orbit Media,190000.0
+apr_0010,2026-05-01 22:18:25,2026-05-02 17:52:58,platform,Identity,Platform Operations,approved,\N,Apex Retail Group,980000.0
+apr_0003,2026-05-02 05:10:52,2026-05-05 21:09:38,security,Data Platform,Security,approved,\N,Cobalt Manufacturing,280000.0
+apr_0048,2026-05-02 10:58:55,2026-05-02 18:12:59,platform,Payments,Platform Operations,rejected,tkt_00508,BluePeak Logistics,690000.0
+apr_0061,2026-05-02 15:08:42,2026-05-03 11:27:51,finance,Orders,Finance,approved,tkt_01128,Helio Health,860000.0
+apr_0069,2026-05-03 03:59:43,2026-05-03 16:43:12,finance,Customer Support,Finance,approved,\N,Foundry Labs,42000.0
+apr_0095,2026-05-05 22:20:56,2026-05-06 18:28:38,legal,Fulfillment,Legal,approved,\N,Northstar Bank,1250000.0
+apr_0051,2026-05-06 08:30:20,2026-05-09 20:48:27,security,Data Platform,Security,approved,\N,BluePeak Logistics,690000.0
+apr_0035,2026-05-07 07:58:35,2026-05-09 00:02:14,platform,Customer Support,Platform Operations,approved,tkt_00880,Northstar Bank,1250000.0
+apr_0098,2026-05-09 00:24:38,2026-05-09 20:42:31,manager,Identity,Engineering Management,approved,tkt_00726,BluePeak Logistics,690000.0
+apr_0050,2026-05-09 10:39:50,2026-05-11 11:45:41,legal,Fulfillment,Legal,approved,tkt_00419,Riverline SaaS,145000.0
+apr_0092,2026-05-10 01:16:41,2026-05-11 08:22:33,platform,Data Platform,Platform Operations,approved,tkt_00907,Northstar Bank,1250000.0
+apr_0034,2026-05-10 05:16:58,\N,security,Identity,Security,pending,\N,Summit Airlines,740000.0
+apr_0026,2026-05-11 15:45:21,\N,legal,Fulfillment,Legal,pending,\N,Apex Retail Group,980000.0
+apr_0090,2026-05-12 06:36:26,2026-05-15 20:35:02,security,Customer Support,Security,approved,tkt_01193,Riverline SaaS,145000.0
+apr_0017,2026-05-13 17:41:48,2026-05-14 16:52:47,platform,Data Platform,Platform Operations,approved,\N,Northstar Bank,1250000.0
+apr_0029,2026-05-14 03:27:10,2026-05-15 23:11:46,legal,Fulfillment,Legal,approved,tkt_00830,Apex Retail Group,980000.0
+apr_0012,2026-05-16 18:50:27,2026-05-20 07:14:30,security,Fulfillment,Security,approved,\N,Helio Health,860000.0
+apr_0087,2026-05-17 07:13:01,2026-05-19 04:26:32,finance,Data Platform,Finance,approved,\N,Northstar Bank,1250000.0
+apr_0089,2026-05-17 14:32:41,2026-05-19 17:40:46,legal,Fulfillment,Legal,approved,tkt_00685,Riverline SaaS,145000.0
+apr_0007,2026-05-18 08:57:50,2026-05-18 10:57:50,manager,Orders,Engineering Management,approved,\N,Cobalt Manufacturing,280000.0
+apr_0023,2026-05-18 12:37:43,2026-05-18 14:37:43,manager,Billing,Engineering Management,approved,tkt_00997,Apex Retail Group,980000.0
+apr_0018,2026-05-19 00:49:11,2026-05-19 21:48:13,manager,Data Platform,Engineering Management,approved,tkt_00360,Cobalt Manufacturing,280000.0
+apr_0060,2026-05-19 06:53:47,2026-05-19 08:53:47,platform,Payments,Platform Operations,approved,tkt_01142,Apex Retail Group,980000.0
+apr_0022,2026-05-19 13:46:32,2026-05-23 07:36:47,security,Billing,Security,approved,\N,Northstar Bank,1250000.0
+apr_0096,2026-05-20 13:52:53,2026-05-20 21:59:26,manager,Identity,Engineering Management,approved,tkt_00396,BluePeak Logistics,690000.0
+apr_0059,2026-05-21 21:18:27,2026-05-23 02:01:11,finance,Fulfillment,Finance,approved,\N,Summit Airlines,740000.0
+apr_0030,2026-05-22 07:02:23,2026-05-23 15:59:07,finance,Billing,Finance,approved,\N,Orbit Media,190000.0
+apr_0002,2026-05-22 11:50:22,2026-05-22 18:34:56,legal,Fulfillment,Legal,approved,tkt_00236,Apex Retail Group,980000.0
+apr_0020,2026-05-23 16:53:19,2026-05-25 14:09:50,finance,Billing,Finance,approved,tkt_00667,Northstar Bank,1250000.0
+apr_0014,2026-05-24 15:32:06,2026-05-25 15:38:25,finance,Orders,Finance,approved,\N,BluePeak Logistics,690000.0
+apr_0008,2026-05-25 04:18:34,2026-05-26 02:29:05,manager,Fulfillment,Engineering Management,approved,tkt_00051,Helio Health,860000.0
+apr_0045,2026-05-26 16:52:35,2026-05-27 23:55:06,manager,Billing,Engineering Management,approved,tkt_00112,Apex Retail Group,980000.0
+apr_0094,2026-05-26 18:11:49,2026-05-28 14:06:34,finance,Identity,Finance,approved,\N,Riverline SaaS,145000.0
+apr_0049,2026-05-27 11:17:10,2026-05-28 04:47:54,finance,Orders,Finance,approved,tkt_00798,Summit Airlines,740000.0
+apr_0055,2026-05-27 14:40:08,2026-05-28 13:07:48,finance,Billing,Finance,approved,\N,BluePeak Logistics,690000.0
+apr_0072,2026-05-31 08:18:45,2026-06-01 08:47:15,manager,Fulfillment,Engineering Management,approved,tkt_00892,Northstar Bank,1250000.0
+apr_0063,2026-06-02 12:10:48,\N,security,Billing,Security,pending,tkt_00479,Summit Airlines,740000.0

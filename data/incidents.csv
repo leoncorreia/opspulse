@@ -1,0 +1,66 @@
+incident_id,started_at,resolved_at,severity,service,owner_team,root_cause,related_deployment_id,customer_impact
+inc_0029,2026-03-15 04:46:18,2026-03-15 17:54:11,sev3,payments-api,Payments,third_party_dependency,dep_0101,1
+inc_0044,2026-03-18 02:07:15,2026-03-18 03:07:15,sev4,data-pipelines,Data Platform,schema_mismatch,dep_0001,0
+inc_0045,2026-03-18 12:32:43,2026-03-18 16:14:39,sev2,orders-api,Orders,schema_mismatch,dep_0046,0
+inc_0058,2026-03-20 02:59:30,\N,sev2,identity,Identity,bad_config,\N,0
+inc_0064,2026-03-20 04:32:18,2026-03-20 06:50:32,sev4,billing,Billing,third_party_dependency,\N,0
+inc_0054,2026-03-23 16:28:33,2026-03-23 18:50:45,sev1,orders,Orders,third_party_dependency,\N,1
+inc_0063,2026-03-25 19:02:28,\N,sev3,billing,Billing,capacity_saturation,\N,1
+inc_0003,2026-03-26 11:51:13,2026-03-26 22:28:18,sev3,payments-api,Payments,bad_config,dep_0100,1
+inc_0008,2026-03-26 12:09:13,2026-03-26 16:33:33,sev2,payments-api,Payments,bad_config,dep_0100,0
+inc_0062,2026-03-27 01:51:42,2026-03-27 05:50:33,sev3,customer-support,Customer Support,schema_mismatch,\N,1
+inc_0043,2026-03-28 11:36:42,\N,sev4,payments-api,Payments,deployment_regression,dep_0193,0
+inc_0022,2026-03-30 21:11:37,2026-03-31 03:17:18,sev3,identity-service,Identity,third_party_dependency,dep_0161,1
+inc_0024,2026-04-02 06:36:14,2026-04-02 10:31:32,sev3,billing-webhooks,Billing,deployment_regression,dep_0163,0
+inc_0018,2026-04-04 00:50:26,2026-04-04 05:14:23,sev2,payments-api,Payments,capacity_saturation,dep_0137,1
+inc_0025,2026-04-04 07:25:26,\N,sev2,payments-api,Payments,deployment_regression,dep_0137,1
+inc_0010,2026-04-04 08:25:18,2026-04-04 12:44:59,sev2,orders-api,Orders,schema_mismatch,dep_0060,0
+inc_0019,2026-04-04 17:28:48,2026-04-04 23:11:07,sev3,payments-api,Payments,capacity_saturation,dep_0180,1
+inc_0033,2026-04-05 00:00:04,2026-04-05 01:00:04,sev2,payments-api,Payments,schema_mismatch,dep_0153,1
+inc_0012,2026-04-05 07:39:44,2026-04-05 19:44:48,sev3,billing-webhooks,Billing,capacity_saturation,dep_0209,0
+inc_0030,2026-04-06 17:01:49,2026-04-06 20:57:11,sev3,billing-webhooks,Billing,deployment_regression,dep_0192,0
+inc_0005,2026-04-09 03:25:48,2026-04-09 09:49:57,sev2,identity-service,Identity,capacity_saturation,dep_0150,1
+inc_0036,2026-04-17 01:08:11,2026-04-17 08:29:37,sev3,payments-api,Payments,schema_mismatch,dep_0018,0
+inc_0031,2026-04-17 22:41:38,\N,sev2,payments-api,Payments,deployment_regression,dep_0105,1
+inc_0040,2026-04-18 10:17:51,2026-04-18 13:11:31,sev3,billing-webhooks,Billing,capacity_saturation,dep_0164,1
+inc_0061,2026-04-20 14:43:46,2026-04-20 16:10:33,sev2,fulfillment,Fulfillment,capacity_saturation,\N,1
+inc_0057,2026-04-21 23:01:25,2026-04-22 04:01:01,sev1,identity,Identity,third_party_dependency,\N,0
+inc_0035,2026-04-23 04:49:23,2026-04-23 12:09:46,sev4,data-pipelines,Data Platform,schema_mismatch,dep_0090,0
+inc_0065,2026-04-23 07:19:56,2026-04-23 15:04:18,sev2,fulfillment,Fulfillment,deployment_regression,\N,0
+inc_0038,2026-04-24 08:08:57,2026-04-24 10:31:24,sev1,orders-api,Orders,schema_mismatch,dep_0151,0
+inc_0011,2026-04-24 10:24:02,2026-04-24 20:53:09,sev3,payments-api,Payments,capacity_saturation,dep_0201,1
+inc_0037,2026-04-24 13:26:57,2026-04-24 17:08:41,sev3,orders-api,Orders,schema_mismatch,dep_0151,0
+inc_0001,2026-04-24 20:02:54,2026-04-25 05:56:52,sev4,payments-api,Payments,deployment_regression,dep_0122,0
+inc_0051,2026-04-25 01:39:24,2026-04-25 07:00:00,sev3,payments-api,Payments,third_party_dependency,dep_0068,1
+inc_0052,2026-04-25 08:46:51,2026-04-25 09:46:51,sev4,identity-service,Identity,deployment_regression,dep_0212,0
+inc_0007,2026-04-25 16:59:24,2026-04-26 00:16:40,sev3,payments-api,Payments,deployment_regression,dep_0068,0
+inc_0015,2026-04-25 20:54:38,2026-04-26 06:26:48,sev1,payments-api,Payments,deployment_regression,dep_0183,1
+inc_0020,2026-04-25 22:15:24,2026-04-26 05:02:17,sev2,payments-api,Payments,deployment_regression,dep_0068,1
+inc_0060,2026-04-26 03:11:34,2026-04-26 13:19:12,sev2,payments,Payments,schema_mismatch,\N,0
+inc_0053,2026-04-29 13:44:35,2026-04-29 23:03:10,sev3,customer-support,Customer Support,bad_config,\N,0
+inc_0004,2026-05-01 14:51:46,2026-05-01 17:55:37,sev4,data-pipelines,Data Platform,bad_config,dep_0188,0
+inc_0017,2026-05-01 14:53:12,2026-05-01 20:07:41,sev2,orders-api,Orders,deployment_regression,dep_0080,0
+inc_0028,2026-05-02 16:33:04,2026-05-03 05:22:24,sev2,payments-api,Payments,deployment_regression,dep_0207,0
+inc_0059,2026-05-05 11:57:24,2026-05-05 12:57:24,sev2,customer-support,Customer Support,schema_mismatch,\N,0
+inc_0023,2026-05-08 16:04:02,2026-05-08 18:25:56,sev2,billing-webhooks,Billing,deployment_regression,dep_0216,0
+inc_0027,2026-05-08 23:34:05,2026-05-09 01:39:34,sev3,billing-webhooks,Billing,deployment_regression,dep_0156,0
+inc_0041,2026-05-09 14:40:59,2026-05-09 18:12:53,sev4,payments-api,Payments,schema_mismatch,dep_0029,1
+inc_0048,2026-05-09 17:20:41,2026-05-10 05:51:24,sev2,payments-api,Payments,deployment_regression,dep_0211,0
+inc_0032,2026-05-09 22:37:41,2026-05-10 06:09:54,sev3,payments-api,Payments,bad_config,dep_0211,0
+inc_0002,2026-05-10 15:57:12,2026-05-11 00:15:55,sev4,payments-api,Payments,capacity_saturation,dep_0210,1
+inc_0026,2026-05-15 03:20:19,2026-05-15 11:08:10,sev2,payments-api,Payments,schema_mismatch,dep_0171,1
+inc_0047,2026-05-15 10:27:19,2026-05-15 20:22:03,sev3,payments-api,Payments,third_party_dependency,dep_0171,1
+inc_0055,2026-05-16 06:36:34,2026-05-16 13:11:02,sev2,identity,Identity,capacity_saturation,\N,0
+inc_0039,2026-05-16 11:34:36,2026-05-16 20:41:56,sev2,payments-api,Payments,deployment_regression,dep_0133,0
+inc_0049,2026-05-16 19:21:36,2026-05-17 03:23:19,sev3,payments-api,Payments,schema_mismatch,dep_0133,1
+inc_0016,2026-05-17 04:04:15,2026-05-17 07:46:38,sev2,payments-api,Payments,bad_config,dep_0113,1
+inc_0042,2026-05-17 05:03:36,2026-05-17 13:50:33,sev4,payments-api,Payments,deployment_regression,dep_0133,1
+inc_0056,2026-05-17 14:51:03,2026-05-18 01:00:49,sev3,payments,Payments,third_party_dependency,\N,1
+inc_0046,2026-05-21 12:31:27,2026-05-21 16:55:55,sev2,data-pipelines,Data Platform,bad_config,dep_0002,1
+inc_0034,2026-05-23 17:47:34,2026-05-23 21:49:28,sev3,payments-api,Payments,third_party_dependency,dep_0026,1
+inc_0013,2026-05-29 23:20:28,2026-05-30 08:09:02,sev3,payments-api,Payments,deployment_regression,dep_0059,1
+inc_0050,2026-05-30 22:57:35,2026-05-31 06:17:30,sev3,identity-service,Identity,deployment_regression,dep_0165,1
+inc_0014,2026-05-31 16:56:02,2026-05-31 21:00:05,sev3,identity-service,Identity,capacity_saturation,dep_0147,1
+inc_0006,2026-05-31 22:10:35,2026-06-01 11:45:58,sev3,identity-service,Identity,capacity_saturation,dep_0165,1
+inc_0009,2026-06-06 01:20:54,2026-06-06 12:28:14,sev1,payments-api,Payments,deployment_regression,dep_0086,1
+inc_0021,2026-06-06 11:29:23,2026-06-06 22:49:14,sev3,payments-api,Payments,deployment_regression,dep_0194,1
