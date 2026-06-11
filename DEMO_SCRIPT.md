@@ -15,6 +15,11 @@ Enterprise ops teams have too many queues and no clear priority order. Tickets, 
 7. Show `customer_account_health.sql`: Northstar Bank and other enterprise accounts surface as high-risk accounts.
 8. End with `ops_copilot_final_context.sql` feeding the Hex AI cell: the recommendation is grounded in the ClickHouse evidence.
 
+Optional AI extension if time allows:
+
+- Show `ai_sla_rescue_context.sql` to generate an SLA rescue plan for the highest-value at-risk tickets.
+- Show `ai_approval_escalation_context.sql` to generate a Security approval escalation brief.
+
 ## ClickHouse Value
 
 ClickHouse Cloud is the analytics engine behind the control tower. It joins operational facts with account and capacity context, then computes SLA risk, workload pressure, approval delay, ARR exposure, and recommendation evidence fast enough for live review.

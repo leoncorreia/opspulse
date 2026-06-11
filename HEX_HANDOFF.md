@@ -89,6 +89,11 @@ Demo line: "The AI recommendation is grounded only in ClickHouse evidence, not a
 
 Use `hex/AI_CELL_PROMPT.md` as the prompt instructions for the Hex AI cell.
 
+Optional additional AI workflows:
+
+- `queries/ai_sla_rescue_context.sql`: add a SQL cell plus an AI cell titled "SLA Rescue Plan". Use the `llm_prompt` column as the AI input.
+- `queries/ai_approval_escalation_context.sql`: add a SQL cell plus an AI cell titled "Approval Escalation Brief". Use the `llm_prompt` column as the AI input.
+
 ### 5. SLA Breach Predictor
 
 SQL file: `queries/sla_breach_predictor.sql`
@@ -202,6 +207,8 @@ Expected result: `1200`
 - `queries/kpi_summary.sql`
 - `queries/executive_prioritization.sql`
 - `queries/ops_copilot_final_context.sql`
+- `queries/ai_sla_rescue_context.sql`
+- `queries/ai_approval_escalation_context.sql`
 - `queries/sla_breach_predictor.sql`
 - `queries/capacity_adjusted_workload.sql`
 - `queries/approval_bottlenecks.sql`
